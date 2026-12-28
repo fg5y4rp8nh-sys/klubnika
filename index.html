@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Клубника в шоколаде</title>
+<meta name="claude:search" content="Сайт-визитка для продажи клубники в шоколаде. Восемь экранов на одном видео: шоколад поливает ягоду, лента шоколада обвивает её, собирается красная коробка, три ягоды на шоколадной волне, доставка, хранение со снежинками, сердце с формой заказа. Белый, красный и шоколадный цвета. Лендинг, video scroll website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Golos+Text:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--red:#b80d29;--ink:#2c110c;--pad:clamp(24px,4.4vw,84px);--h:min(4.1vw,8.2vh)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f6f2e8;color:var(--ink);font:400 clamp(16px,1.22vw,21px)/1.5 "Golos Text",system-ui,sans-serif}
+h1,h2,h3,.big{font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:min(5.5vw,12vh)}h2{font-size:var(--h);text-wrap:balance}h3{font-size:clamp(19px,1.6vw,28px)}
+p,dl,dd,ol{margin:0;padding:0}a{color:inherit}
+#stage{position:fixed;inset:0;overflow:hidden;background:#f6f2e8}
+#film{position:absolute;inset:0;width:100%;height:100%;display:block}
+.in{position:fixed;inset:0;z-index:1;pointer-events:none;padding:64px var(--pad) 28px;display:grid;align-content:center;justify-items:start;gap:clamp(16px,2.6vh,30px);visibility:hidden;opacity:0;transform:translateY(14px);transition:opacity .22s,transform .22s,visibility 0s .22s}
+.on .in{pointer-events:auto;visibility:visible;opacity:1;transform:none;transition:opacity .6s ease-out,transform .7s cubic-bezier(.2,.8,.2,1)}
+.in>*{width:min(41vw,760px)}.in>.btn{width:auto}
+.r .in{padding-left:57vw}.r .in>*{width:100%}.r .in>.btn{width:auto}
+.w{color:#fff}
+nav{position:fixed;inset:0 0 auto;z-index:3;height:64px;display:flex;align-items:center;gap:clamp(24px,3.4vw,64px);padding:0 var(--pad);transition:color .5s;pointer-events:none}
+nav.w{color:#fff}nav a{pointer-events:auto;display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500;font-size:clamp(16px,1.1vw,19px)}
+nav .logo{font:400 clamp(17px,1.2vw,21px) "Dela Gothic One",sans-serif}nav div{display:flex;gap:clamp(14px,1.7vw,34px)}
+nav a[aria-current],nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 36px;border:0;border-radius:28px;background:var(--red);color:#fff;font:600 18px/1.2 "Golos Text",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .16s ease-out,background .16s}
+.btn:active{transform:scale(.97)}.w .btn{background:#fff;color:var(--red)}
+@media(hover:hover){.btn:hover{background:#960920}.w .btn:hover{background:#ffe0da}}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.small{font-size:15px;opacity:.85}
+.lead{font-size:clamp(18px,1.5vw,26px)}
+.list{display:grid;gap:clamp(14px,2.6vh,28px)}.list h3{margin-bottom:5px}
+.w .list h3{color:#ffb3a8}.list h3{color:var(--red)}
+fieldset{border:0;margin:0;padding:0}legend{padding:0;margin-bottom:12px;font-weight:600}
+.pick{display:flex;gap:12px}
+.pick label{position:relative;display:grid;place-items:center;width:68px;height:68px;border-radius:50%;background:#fff;cursor:pointer;font:400 22px "Dela Gothic One",sans-serif;transition:background .16s,color .16s}
+.pick input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;font-size:16px}
+.pick label:has(:checked){background:var(--red);color:#fff}.pick label:has(:focus-visible){outline:3px solid var(--red);outline-offset:3px}
+.cost{font-size:min(5vw,10vh);color:var(--red);white-space:nowrap}
+#kak .in{align-content:space-between;padding-top:60px;gap:0}#kak h2{font-size:min(3.4vw,6.4vh)}#kak .in>*{width:100%}
+#kak ol{list-style:none;counter-reset:n;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3vw;padding:0 9vw 0 9vw}
+#kak li{counter-increment:n;display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:start}
+#kak li::before{content:counter(n);font:400 min(3.6vw,7vh)/1 "Dela Gothic One",sans-serif;color:#ffb3a8}
+#kak b{display:block;font-weight:600;font-size:clamp(17px,1.4vw,24px)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.6vh,18px) 16px}
+form label{display:grid;gap:5px;font-weight:500}.f{grid-column:1/-1}
+input:not([type=radio]),textarea{width:100%;min-height:50px;padding:11px 16px;border:0;border-radius:12px;background:#fff;color:var(--ink);font:400 17px/1.4 "Golos Text",system-ui,sans-serif;-webkit-appearance:none;appearance:none}
+textarea{height:clamp(52px,9vh,96px);resize:none}
+#done{white-space:pre-line}#done:empty{display:none}.sent form{display:none}
+#end .in{grid-template-columns:27vw 27vw;justify-content:space-between;align-items:center;padding-top:0;padding-bottom:0}#end .in>*{width:100%;display:grid;gap:18px}
+/* узкие окна: видео сверху, текст под ним */
+@media(max-width:900px){
+ html,body{position:fixed;inset:0;width:100%;height:auto;touch-action:none}
+ nav{height:56px;padding:0 20px;justify-content:space-between}nav div a:not(:last-child){display:none}nav .logo{font-size:17px}nav a{font-size:16px}
+ .in,.r .in,#kak .in,#end .in{top:auto;bottom:0;padding:0 20px calc(18px + env(safe-area-inset-bottom));align-content:end;justify-items:stretch;grid-template-columns:minmax(0,1fr);gap:12px;max-height:calc(100% - 56px);overflow:auto;touch-action:pan-y}
+ .in>*,.r .in>*,#end .in>*{width:100%}.in>.btn,.r .in>.btn{width:100%}
+ body{font-size:15px;line-height:1.4}h1{font-size:min(11.4vw,54px)}h2,#kak h2{font-size:min(7.6vw,38px)}h3{font-size:17px}.lead{font-size:16px}.small{font-size:14px}
+ .btn{min-height:52px;font-size:17px}.list{gap:9px}.list h3{margin-bottom:1px}
+ legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#nabory .in{gap:11px}#nabory .small{margin-top:-3px;font-size:13px}.pick{gap:10px}.pick label{width:52px;height:52px;font-size:18px}
+ #nabory .in>div{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}.cost{font-size:31px}#about{font-size:14px;line-height:1.35}
+ #kak ol{grid-template-columns:minmax(0,1fr);gap:10px;padding:0}#kak li{grid-template-columns:34px 1fr}#kak li::before{font-size:32px}#kak b{font-size:17px}
+ #dostavka .list{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;font-size:14px;line-height:1.35}
+ #hranenie .list{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;font-size:14px;line-height:1.35}#hranenie h3{font-size:15px}
+ form{gap:9px 12px}form label{gap:3px;font-size:14px}input:not([type=radio]),textarea{min-height:46px;padding:8px 14px;font-size:16px}.note{display:none}form .btn{width:100%}
+ #end .in{gap:12px}#end .in>*{gap:7px}#end .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="stage" aria-hidden="true"><canvas id="film"></canvas></div>
+<nav id="nav" aria-label="Разделы"><a class="logo" href="#top">Ваш логотип</a><div><a href="#sostav">Состав</a><a href="#nabory">Наборы</a><a href="#dostavka">Доставка</a><a href="#hranenie">Хранение</a><a href="#zakaz">Заказать</a></div></nav>
+<main>
+<section id="top"><div class="in"><h1>Клубника<br>в шоколаде</h1><p class="lead">Готовим на заказ. Наборы от 9 ягод, цена от 1&nbsp;900&nbsp;₽. Доставка в день заказа.</p><a class="btn" href="#zakaz">Заказать</a></div></section>
+<section id="sostav" class="w r"><div class="in"><h2>Из чего готовим</h2><div class="list">
+ <div><h3>Клубника</h3><p>Свежая и крупная. Перебираем вручную перед каждым заказом.</p></div>
+ <div><h3>Шоколад</h3><p>Тёмный, молочный и белый.</p></div>
+ <div><h3>Декор</h3><p>Шоколадные нити, фундук, кокос, малина.</p></div></div></div></section>
+<section id="nabory"><div class="in"><h2>Наборы и цены</h2><fieldset><legend>Сколько ягод</legend><div class="pick" id="size"></div></fieldset><div><div class="big cost" id="cost"></div><p id="about"></p></div><a class="btn" href="#zakaz">Заказать</a><p class="small">Цены указаны для примера.</p></div></section>
+<section id="kak" class="w"><div class="in"><h2>Как заказать</h2><ol>
+ <li><div><b>Выберите набор</b>9, 12, 16 или 20 ягод.</div></li>
+ <li><div><b>Оставьте заявку</b>Имя, телефон, дата и время.</div></li>
+ <li><div><b>Получите заказ</b>Доставка или самовывоз.</div></li></ol></div></section>
+<section id="dostavka" class="r"><div class="in"><h2>Доставка и&nbsp;оплата</h2><div class="list">
+ <div><h3>Сроки</h3><p>Заказы до 14:00 доставляем в тот же день. На праздники принимаем заказы за 2–3 дня.</p></div>
+ <div><h3>Стоимость</h3><p>Зависит от адреса, сообщаем до оплаты. Самовывоз бесплатный.</p></div>
+ <div><h3>Оплата</h3><p>Перевод на карту после подтверждения заказа.</p></div>
+ <div><h3>Упаковка</h3><p>Подарочная коробка с лентой входит в цену. Можно добавить открытку.</p></div></div></div></section>
+<section id="hranenie" class="w"><div class="in"><h2>Как хранить</h2><div class="list">
+ <div><h3>24 часа</h3><p>Срок хранения с момента доставки.</p></div>
+ <div><h3>+2…+6 °C</h3><p>Храните в холодильнике в закрытой коробке.</p></div>
+ <div><h3>За 10 минут</h3><p>До подачи достаньте коробку из холодильника.</p></div></div>
+ <p class="small">Аллергены: клубника, молоко, соя, орехи, кокос.</p></div></section>
+<section id="zakaz" class="w"><div class="in" id="order"><h2>Оформить заказ</h2><p id="sum" class="lead"></p>
+ <form id="form"><label>Имя<input id="f-name" autocomplete="name" required></label><label>Телефон, Telegram<input id="f-contact" required></label>
+ <label class="f">Дата и время<input id="f-when" placeholder="Например, 14 февраля к 18:00"></label><label class="f note">Комментарий<textarea id="f-note"></textarea></label>
+ <div class="f"><button class="btn">Заказать</button></div></form><p id="done" role="status"></p></div></section>
+<section id="end" class="w"><div class="in"><div><h2>Контакты</h2><p>Телефон, Telegram и Instagram*</p><p>Город и адрес самовывоза</p></div><div><a class="btn" href="#zakaz" style="justify-self:start">Заказать</a><p class="small">Макет для согласования. Логотип, контакты, цены и условия заменим на ваши.</p><p class="small">*Принадлежит Meta, деятельность которой запрещена в РФ.</p></div></div></section>
+</main>
+<script>
+/* ---------- Наборы и цены меняются здесь ---------- */
+const SIZE=[{n:9,price:1900},{n:12,price:2400},{n:16,price:3100},{n:20,price:3800}];
+const $=i=>document.getElementById(i);
+{
+ let cur=0;const rub=n=>n.toLocaleString('ru-RU')+' ₽';
+ $('size').innerHTML=SIZE.map((o,i)=>`<label><input type="radio" name="size" id="size-${i}" value="${i}" ${i?'':'checked'}>${o.n}</label>`).join('');
+ const paint=()=>{const o=SIZE[cur];$('cost').textContent=rub(o.price);$('about').textContent=o.n+' ягод ассорти в подарочной коробке.'+(o.n>9?' На видео набор из 9 ягод.':'');$('sum').textContent=`Ваш набор: ${o.n} ягод, ${rub(o.price)}`};
+ $('size').addEventListener('change',e=>{cur=+e.target.value;paint()});paint();
+ $('form').addEventListener('submit',e=>{e.preventDefault();const v=i=>$(i).value.trim(),o=SIZE[cur];
+  $('done').textContent='Это макет: на готовом сайте заказ придёт вам в Telegram.\n\n'+[`Набор: ${o.n} ягод, ${rub(o.price)}`,'Имя: '+v('f-name'),'Связь: '+v('f-contact'),v('f-when')&&'Когда: '+v('f-when'),v('f-note')&&'Комментарий: '+v('f-note')].filter(Boolean).join('\n');$('order').classList.add('sent')});
+}
+/* ---------- Фильм: один непрерывный поток кадров вперёд, назад и на месте ---------- */
+{
+const PH0=matchMedia('(max-width:900px)').matches,D=PH0?[240, 180, 204, 174, 234, 216, 228, 216]:[210, 198, 186, 174, 138, 210, 234, 102],SHOW=PH0?[.7,.6,.6,.6,.6,.6,.6,.6]:[0.0, 1.733, 0.95, 1.383, 0.883, 1.283, 1.117, 0.983],TURN=PH0?[0,.22,.22,.22,.22,.22,.22,.22]:[0.0, 0.583, 0.533, 0.383, 0.367, 1.15, 1.033, 0.783],POS=[1,0,1,.5,0,1,1,.5],BG=['#f6f2e8','#251205','#f6f2e8','#8f1020','#f6f2e8','#40231a','#b21c2c','#35190f'],PH=matchMedia('(max-width:900px)').matches,W=PH?1080:2560,H=PH?1920:1440,US=16667,TOP=[0.09, 0.0, 0.085, 0.05, 0.065, 0.03, 0.06, 0.05];
+const S=[...document.querySelectorAll('main section')],K=S.length-1,stage=$('stage'),cv=$('film'),cx=cv.getContext('2d',{alpha:false}),nav=$('nav'),links=[...document.querySelectorAll('nav div a')],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(PH)S.forEach((e,k)=>e.classList.toggle('w',[1,1,0,1,0,1,1,0][k]>0));matchMedia('(max-width:900px)').addEventListener('change',()=>location.reload());
+const tick0=()=>new Promise(f=>setTimeout(f,0));
+/* данные */
+const data={},done={};
+async function raw(t){if(Uint8Array.fromBase64)return Uint8Array.fromBase64(t);const n=t.length,pad=t.endsWith('==')?2:t.endsWith('=')?1:0,u=new Uint8Array(n/4*3-pad),Q=262144;let o=0;
+ for(let p=0;p<n;p+=Q){const q=atob(t.slice(p,p+Q));for(let k=0;k<q.length;k++)u[o++]=q.charCodeAt(k);await tick0()}return u}
+const get=n=>data[n]||(data[n]=(async()=>{let t;const e=document.getElementById('f-'+n);if(e){t=e.textContent.trim();e.remove()}else for(let k=0;;k++){try{const q=await fetch('film/'+n+'.txt');if(!q.ok)throw 0;t=(await q.text()).trim();break}catch(x){if(k>3){delete data[n];throw x}await new Promise(f=>setTimeout(f,700))}}
+ const u=await raw(t),v=new DataView(u.buffer,u.byteOffset),c=v.getUint32(0,true),f=[];let p=4+4*c;for(let k=0;k<c;k++){const x=v.getUint32(4+4*k,true);f.push([p,x>>>1,x&1]);p+=x>>>1}return done[n]={u,f,n:c}})());
+(async()=>{for(const n of PH?['m1','m2','m3','m4','m5','m6','m7','m8']:['s1','s2','b2','s3','b3','s4','b4','s5','b5','s6','b6','s7','b7','s8','b8']){await get(n).catch(()=>{});await new Promise(f=>setTimeout(f,40))}})();
+/* дорожка: переход, за ним спокойное движение по кругу */
+let dir=1,ps=0,op=0,tr=null,v=0,feed=0,gen=0,dec=null,fails=0,still=false,seq=0,shown=null,old=null,fade=1,fresh=false,goal=0,wait=0,px=1,py=.5,prev=0,scene=-1,panel=-2;
+const meta=new Map(),q=[]; // q — готовые кадры {k,f}
+const actual=k=>k<tr.a.n?[tr.a,k]:[tr.b,tr.lo+(k-tr.a.n)%(tr.b.n-tr.lo)];
+const keyAt=k=>{while(k>0&&!(k<tr.a.n?tr.a.f[k][2]:(()=>{const[c,j]=actual(k);return c.f[j][2]})()))k--;return k};
+function decoder(){dec=new VideoDecoder({output(f){fails=0;const m=meta.get(f.timestamp);meta.delete(f.timestamp);if(!m||m.g!==gen||m.k<Math.floor(v)){f.close();return}q.push({k:m.k,f})},error(){dec=null;meta.clear();if(++fails>3){still=true;last=null}}});
+ dec.configure({codec:PH?'avc1.64002a':'avc1.640033',codedWidth:W,codedHeight:H,optimizeForLatency:true,hardwareAcceleration:fails>1?'prefer-software':'no-preference'})}
+function start(a,b,lo,i,back,k,ms){ // начать дорожку с кадра k
+ tr={a,b,lo,i,back};v=k;gen++;feed=keyAt(Math.floor(k));for(const x of q)x.f.close();q.length=0;if(shown){if(old)old.close();old=shown;shown=null;op=ps}ps=i;fade=0;tr.ms=ms;fresh=true}
+function pump(){if(!dec||dec.state==='closed'){if(document.hidden)return;feed=keyAt(Math.floor(v));for(const x of q)x.f.close();q.length=0;gen++;try{decoder()}catch(e){dec=null;if(++fails>3)still=true;return}}
+ while(meta.size+q.length<7&&dec&&dec.state==='configured'){const[c,j]=actual(feed),[p,n,key]=c.f[j],t=seq++*US;meta.set(t,{k:feed,g:gen});dec.decode(new EncodedVideoChunk({type:key?'key':'delta',timestamp:t,data:c.u.subarray(p,p+n)}));feed++}}
+/* переходы */
+const info=()=>{if(!tr)return{i:0,t:0,back:false};const n=tr.a.n;if(tr.back){if(v>=n-1)return{i:tr.i-1,t:99,back:false};return{i:tr.i,t:Math.max(0,(D[tr.i]-2*v)/60),back:true}}return{i:tr.i,t:v>=D[tr.i]?99:v/60,back:false}};
+async function need(...n){const t=++wait;const r=n.map(x=>done[x]);if(r.every(Boolean))return r;const x=await Promise.all(n.map(get)).catch(()=>null);return t===wait?x:null}
+async function forward(i,k,ms){const x=await need((PH?'m':'s')+(i+1));if(x)start(x[0],x[0],D[i],i,false,k,ms)}
+async function backward(i,k,ms){const x=await need('b'+(i+1),'s'+i);if(x)start(x[0],x[1],D[i-1],i,true,k,ms)}
+function go(g,jump){g=Math.max(0,Math.min(K,g));if(g===goal&&tr)return;const was=goal;goal=g;if(still)return;if(calm){forward(g,D[g],1);return}
+ if(PH){dir=g>was?1:-1;forward(g,g>was||jump?0:D[g],560);return}
+ const n=info(),mid=n.t<98&&!(n.i===0&&!n.back);
+ if(jump&&Math.abs(g-was)>1){forward(g,g?Math.floor(D[g]*.45/30)*30:0,380);return}
+ if(mid&&!n.back&&g===n.i-1){backward(n.i,Math.min(done['b'+(n.i+1)]?done['b'+(n.i+1)].n-1:0,Math.round((D[n.i]-v)/2)),130);return}
+ if(mid&&n.back&&g===n.i){forward(n.i,Math.max(0,Math.round(D[n.i]-2*v)),130);return}
+ if(g>was)forward(g,0,mid?260:160);else backward(g+1,0,mid?260:160)}
+/* текст и меню привязаны к кадру */
+function look(){const n=still?{i:goal,t:99}:info(),i=n.i,t=n.t;
+ const on=PH?(t>=SHOW[i]?i:-1):t>=SHOW[i]&&!(n.back&&t<D[i]/60-.12)?i:i&&t<=(n.back?.4:.05)?i-1:-1;if(on!==panel){panel=on;S.forEach((e,k)=>e.classList.toggle('on',k===on))}
+ const s=i&&t<TURN[i]?i-1:i;if(s!==scene){scene=s;nav.classList.toggle('w',S[s].classList.contains('w'));for(const a of links)a.hash==='#'+S[s].id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')}}
+/* рисование */
+const pic=new Image;pic.src=document.getElementById(PH?'mp1':'p1')?document.getElementById(PH?'mp1':'p1').textContent.trim():PH?'film/mp1.jpg':'film/p1.jpg';const pics=[pic];
+const picture=i=>pics[i]||(pics[i]=Object.assign(new Image,{src:document.getElementById((PH?'mp':'p')+(i+1))?document.getElementById((PH?'mp':'p')+(i+1)).textContent.trim():'film/'+(PH?'mp':'p')+(i+1)+'.jpg'}));
+function tall(f,w,h,a,i,z,dy){ // телефон: картинка по ширине экрана, а если места мало — чуть меньше; вокруг продолжается её фон
+ const cw=cv.width,ch=cv.height,b0=cw/w*ZM[i],k=b0*z,dw=w*k,dh=h*k,x=(cw-dw)/2,y=-TOP[i]*h*b0+dy*ch-(z-1)*h*b0*.3,b=y+dh;cx.globalAlpha=a;
+ if(y>0)cx.drawImage(f,0,0,w,4,0,0,cw,y+1);if(b<ch)cx.drawImage(f,0,h-6,w,4,0,b-2,cw,ch-b+2);
+ if(x>0){cx.drawImage(f,1,0,3,h,0,y,x+1,dh);cx.drawImage(f,i===7?1:w-4,0,3,h,x+dw-1,y,cw-x-dw+1,dh)}cx.drawImage(f,0,0,w,h,x,y,dw,dh)}
+const ZM=[1,1,1,1,1,1,1,1],BOT=[.615,.55,.66,.435,.61,.615,.595,.55];
+function fit(){const w=stage.clientWidth;S.forEach((e,i)=>{const p=e.querySelector('.in'),b=p.getBoundingClientRect(),r=[...p.children].filter(c=>c.offsetHeight>1).map(c=>c.getBoundingClientRect().top-b.top),top=stage.clientHeight-p.offsetHeight+Math.min(...r);ZM[i]=Math.max(.6,Math.min(1,(top-10)/((BOT[i]-TOP[i])*w*H/W)))})}
+if(PH&&document.fonts)document.fonts.ready.then(()=>{fit();last=null});
+function paint(f,w,h,a){if(PH){tall(f,w,h,a,f===pic?0:still?goal:ps,1,0);return}const cw=cv.width,ch=cv.height,k=Math.max(cw/w,ch/h),sw=cw/k,sh=ch/k;cx.globalAlpha=a;cx.drawImage(f,(w-sw)*px,(h-sh)*py,sw,sh,0,0,cw,ch)}
+function size(){const d=Math.min(devicePixelRatio||1,3),w=stage.clientWidth,h=stage.clientHeight,k=Math.min(PH?d:Math.min(d,2),W/w);cv.width=Math.round(w*k);cv.height=Math.round(h*k);last=null;if(PH)fit();first()}
+let last=null;function first(){if(!shown&&!still&&pic.complete&&pic.naturalWidth){px=1;py=.5;paint(pic,pic.naturalWidth,pic.naturalHeight,1)}}pic.onload=first;
+const STAT={ticks:0,miss:0};
+function frame(now){requestAnimationFrame(frame);const ms=Math.min(100,now-prev);prev=now;look();
+ const tx=POS[scene<0?0:scene],ty=scene===3?0:.5,e=Math.min(1,ms/170);const mx=Math.abs(tx-px)>.001||Math.abs(ty-py)>.001;if(mx){px+=(tx-px)*e;py+=(ty-py)*e}
+ if(still){const p=picture(goal);if(p.complete&&p.naturalWidth&&(last!==p||mx)){last=p;paint(p,p.naturalWidth,p.naturalHeight,1)}return}
+ if(!tr||document.hidden)return;pump();
+ // шаг по времени, без пропусков: если кадр не готов, ждём его
+ let n=ms*.06;n=Math.abs(n-1)<.2?1:Math.abs(n-.5)<.1?.5:Math.min(n,2);
+ if(!fresh&&!(calm&&v>=D[tr.i])){const to=v+n,top=q.length?q[q.length-1].k:Math.floor(v);STAT.ticks++;if(Math.floor(to)>top&&n>=1)STAT.miss++;v=Math.min(to,Math.max(v,top+.99))}
+ const want=Math.floor(v);let hit=null;while(q.length&&q[0].k<=want){if(hit)hit.f.close();hit=q.shift()}
+ if(hit){if(shown)shown.close();shown=hit.f;fresh=false}
+ if(old&&shown){fade=Math.min(1,fade+ms/tr.ms);if(fade>=1){old.close();old=null}}
+ if(shown&&(hit||old||mx)){if(old){const s=fade*fade*(3-2*fade);if(PH){tall(old,W,H,1,op,1+.10*s,-dir*.07*s);tall(shown,W,H,s,ps,1.10-.10*s,dir*.07*(1-s))}else{paint(old,W,H,1);paint(shown,W,H,s)}}else paint(shown,W,H,1)}else if(old&&!shown&&mx&&!PH)paint(old,W,H,1)}
+/* управление: колёсико, трекпад, клавиши, касание. Один жест — один блок */
+let lt=-1e4,la=0,ls=0,st=-1e4,acc=0,open=true;
+addEventListener('wheel',e=>{if(e.ctrlKey)return;const box=e.target.closest('textarea');if(box&&box.scrollHeight>box.clientHeight+2)return;e.preventDefault();
+ const t=e.timeStamp,dy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?600:1),a=Math.abs(dy);if(!a)return;const gap=t-lt,wd=Math.abs(e.wheelDeltaY||0),mouse=e.deltaMode===1||(wd>=120&&wd%120===0&&Math.abs(wd-3*a)>1);
+ const nu=mouse?gap>140:gap>350||(gap>160&&a>la+2);if(nu){acc=0;open=true}else if(Math.sign(dy)!==ls){acc=0;if(t-st>250)open=true}
+ else if(!open&&(mouse?t-st>480:t-st>600&&a>la*1.6+10)){open=true;acc=0}
+ lt=t;la=a;ls=Math.sign(dy);acc+=dy;if(open&&t-st>250&&(mouse||Math.abs(acc)>=4)){open=false;st=t;go(goal+Math.sign(dy));acc=0}},{passive:false});
+addEventListener('keydown',e=>{if(e.target.closest('input,textarea')||e.altKey||e.metaKey||e.ctrlKey)return;const btn=e.target.closest('a,button');
+ const d={ArrowDown:1,PageDown:1,ArrowUp:-1,PageUp:-1}[e.key]||(e.key===' '&&!btn?(e.shiftKey?-1:1):0);if(d){e.preventDefault();if(!e.repeat)go(goal+d)}else if(e.key==='Home'||e.key==='End'){e.preventDefault();go(e.key==='Home'?0:K,true)}});
+let ty0=null,box0=null;addEventListener('touchstart',e=>{ty0=e.touches[0].clientY;box0=e.target.closest('.in')},{passive:true});
+addEventListener('touchend',e=>{if(ty0===null)return;const d=ty0-e.changedTouches[0].clientY;ty0=null;if(Math.abs(d)<45)return;if(box0&&box0.scrollHeight>box0.clientHeight+4&&(d>0?box0.scrollTop+box0.clientHeight<box0.scrollHeight-4:box0.scrollTop>4))return;go(goal+Math.sign(d))},{passive:true});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();go(S.findIndex(s=>'#'+s.id===a.hash),true)}});
+addEventListener('resize',size);size();if(!('VideoDecoder'in window))still=true;else forward(0,calm?D[0]:0,1);requestAnimationFrame(t=>{prev=t;frame(t)});
+window.FILM=()=>({goal,at:info(),v:+v.toFixed(1),q:q.length,meta:meta.size,...STAT,still,loaded:Object.keys(done).length,panel,fails});
+}
+</script>
+</body>
+</html>
