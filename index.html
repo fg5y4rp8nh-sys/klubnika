@@ -198,7 +198,7 @@ window.FILM=()=>({goal,at:info(),v:+v.toFixed(1),q:q.length,meta:meta.size,...ST
 /* ---------- Телефон: один жест — один блок, анимации рисует сам сайт ---------- */
 if(PH){
 const S=[...document.querySelectorAll('main section')],K=S.length-1,IN=S.map(e=>e.querySelector('.in')),nav=$('nav'),root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const D=[138, 170, 204, 174, 234, 216, 228, 200],TOP=[.09,0,.085,.05,.065,.03,.06,.05],BOT=[.615,.55,.66,.435,.61,.615,.595,.55],LIGHT=[1,1,0,1,0,1,1,0];
+const D=[138, 170, 204, 174, 240, 210, 228, 200],TOP=[.09,0,.085,.05,.065,.03,.06,.05],BOT=[.615,.55,.66,.435,.61,.615,.595,.55],LIGHT=[1,1,0,1,0,1,1,0];
 const box=document.createElement('div');box.id='ph';box.setAttribute('aria-hidden','true');document.body.prepend(box);
 const L=S.map((e,k)=>{const el=document.createElement('div');el.className='layer';el.style.zIndex=k;const shot=document.createElement('div');shot.className='shot';const pic=new Image;pic.alt='';shot.append(pic);el.append(shot);box.append(el);e.classList.toggle('w',LIGHT[k]>0);
  return{el,shot,pic,a:'film/a'+(k+1)+'.jpg',z:'film/z'+(k+1)+'.jpg',end:false,vid:null,url:null,see:false,op:'',tr:''}});
